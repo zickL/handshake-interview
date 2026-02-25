@@ -11,7 +11,7 @@ async function main() {
         {
           first_name: 'Jim',
           last_name: 'Hawkins',
-          check_in_time: new Date('2021-02-15T19:35:00Z')
+          check_in_time: new Date('2021-02-15T19:35:00Z'),
           
         },
         {

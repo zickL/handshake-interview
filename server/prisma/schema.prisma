@@ -15,5 +15,8 @@ model Student {
   first_name    String
   last_name     String
   check_in_time DateTime @default(now())
+  email         String @unique
+  major         String
+  check_in_count Int @default(1)
   
 }
